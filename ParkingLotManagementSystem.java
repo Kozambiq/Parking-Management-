@@ -421,7 +421,7 @@ static void parkVehicle() {
 
         DateTimeFormatter fmt = DateTimeFormatter.ofPattern("MM/dd/yyyy hh:mm a"); // formatting date and time
 
-        // check if given plates, if not then updates and add it
+        // check if plate ABC1234, if not then updates and add it
         if (!existing.contains("ABC1234")) {
             records.add(new ParkingRecord("ABC1234", "Car", "P1",
                     LocalDateTime.parse("09/10/2024 08:00 AM", fmt)));
